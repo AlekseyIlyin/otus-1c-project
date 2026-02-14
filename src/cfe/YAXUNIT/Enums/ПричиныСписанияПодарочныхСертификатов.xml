@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="57259f83-622f-455b-a3ee-0176c44d8c9e">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ПричиныСписанияПодарочныхСертификатов" category="Ref">
+				<xr:TypeId>e0abbf27-be67-4d94-9065-4ea0523eb5c4</xr:TypeId>
+				<xr:ValueId>c90a961b-0e60-44dd-b571-f7577b20e743</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ПричиныСписанияПодарочныхСертификатов" category="Manager">
+				<xr:TypeId>cf5afcc5-a491-4639-bb36-e98da77735f6</xr:TypeId>
+				<xr:ValueId>66f2899e-7ef8-4b9a-80cf-b30a216e7f27</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ПричиныСписанияПодарочныхСертификатов" category="List">
+				<xr:TypeId>23692e11-cdb9-4120-8519-7c19814daa12</xr:TypeId>
+				<xr:ValueId>458f1f31-7fd4-4b73-bf75-3e043ca3c97c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПричиныСписанияПодарочныхСертификатов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>0c43257f-6089-4cb5-9e5e-3b095e159121</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="06cf2321-cce0-40f7-ae73-817ffe4d53fd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Использован</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>03e4c992-baa0-4995-ac5c-38e04544e732</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e3a263fb-4c29-4fe5-be29-2a472445ca9a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоСрокуДействия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8eecd9e7-9830-41c7-99fa-a14084412cbe</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

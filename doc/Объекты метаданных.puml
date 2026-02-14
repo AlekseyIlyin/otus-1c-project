@@ -1,0 +1,38 @@
+@startuml 
+!theme C4_united from https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/themes
+!include  https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
+
+LAYOUT_WITH_LEGEND()
+
+AddRelTag("plus", $textColor="Black", $lineColor="Green")
+AddRelTag("plus_dashed", $textColor="Black", $lineColor="Green", $lineStyle = DashedLine())
+AddRelTag("minus", $textColor="Black", $lineColor="red")
+AddRelTag("minus_dashed", $textColor="Black", $lineColor="red", $lineStyle = DashedLine())
+
+title 
+    <b>Учет подарочных сертификатов</b>
+    <i>Схема метаданных</i>
+end title
+
+Container(sprTypeGifrCards, "Виды подарочных сертификатов", "Справочник", "Справочник имеет реквизиты: Номинал и Срок действия в днях (дата окончания определяется документом Выдача сертификатов)")
+Container(sprGiftCards, "ПодарочныеСертификаты", "Справочник", "Подарочные сертификаты")
+Rel_D(sprTypeGifrCards, sprGiftCards, "Владелец", "")
+
+Container(docActCards, "Выдача подарочных сертификатов", "Документ", "Фиксирует факт выдачи сертификата")
+Container(docOutCards, "Списание подарочных сертификатов", "Документ", "Списание подарочных сертификатов полностью или частично")
+
+ContainerDb(db_RsCardDate, "Сроки действия подарочных сертификатов", "Регистр сведений")
+ContainerDb(db_RsCardStatus, "Статусы подарочных сертификатов", "Регистр сведений")
+ContainerDb(db_RnCardStatus, "Остатки подарочных сертификатов", "Регистр накопления")
+
+Rel_D(docActCards, db_RsCardDate, "Проведение", "запись даты окончания действия (текущая дата + срок действия)", $tags="plus")
+Rel_D(docActCards, db_RsCardStatus, "Проведение", "запись статуса: Выдан", $tags="plus")
+Rel_D(docActCards, db_RnCardStatus, "Проведение", "Приход на сумму номинала", $tags="plus")
+
+Rel_U(docOutCards, db_RsCardStatus, "Проведение", "запись статуса: списан", $tags="minus_dashed")
+Rel_U(docOutCards, db_RnCardStatus, "Проведение", "Расход на сумму номинала", $tags="minus")
+
+Container(procGenCards, "Генерация подарочных сертификатов", "Обработка", "")
+Rel_U(procGenCards, sprGiftCards, "Генерация", "Формирует элементы справочника Подарочные сертификаты по указанному виду", $tags="plus")
+
+@enduml

@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаСгенерировать" id="7">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Сгенерировать</CommandName>
+				<ExtendedTooltip name="ФормаСгенерироватьРасширеннаяПодсказка" id="8"/>
+			</Button>
+			<Button name="ФормаЭкспорт" id="28">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЭкспортВоВнешнююИС</CommandName>
+				<ExtendedTooltip name="ФормаЭкспортРасширеннаяПодсказка" id="29"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<InputField name="Вид" id="1">
+			<DataPath>Объект.Вид</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ВидКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ВидРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Количество" id="4">
+			<DataPath>Объект.Количество</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КоличествоКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="КоличествоРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<Table name="СписокСертификатов" id="9">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.СписокСертификатов</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СписокСертификатовКонтекстноеМеню" id="10"/>
+			<AutoCommandBar name="СписокСертификатовКоманднаяПанель" id="11"/>
+			<ExtendedTooltip name="СписокСертификатовРасширеннаяПодсказка" id="12"/>
+			<SearchStringAddition name="СписокСертификатовСтрокаПоиска" id="13">
+				<AdditionSource>
+					<Item>СписокСертификатов</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСертификатовСтрокаПоискаКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="СписокСертификатовСтрокаПоискаРасширеннаяПодсказка" id="15"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСертификатовСостояниеПросмотра" id="16">
+				<AdditionSource>
+					<Item>СписокСертификатов</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСертификатовСостояниеПросмотраКонтекстноеМеню" id="17"/>
+				<ExtendedTooltip name="СписокСертификатовСостояниеПросмотраРасширеннаяПодсказка" id="18"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокСертификатовУправлениеПоиском" id="19">
+				<AdditionSource>
+					<Item>СписокСертификатов</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСертификатовУправлениеПоискомКонтекстноеМеню" id="20"/>
+				<ExtendedTooltip name="СписокСертификатовУправлениеПоискомРасширеннаяПодсказка" id="21"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="СписокСертификатовНомерСтроки" id="22">
+					<DataPath>Объект.СписокСертификатов.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокСертификатовНомерСтрокиКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="СписокСертификатовНомерСтрокиРасширеннаяПодсказка" id="24"/>
+				</LabelField>
+				<InputField name="СписокСертификатовСертификат" id="25">
+					<DataPath>Объект.СписокСертификатов.Сертификат</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СписокСертификатовСертификатКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="СписокСертификатовСертификатРасширеннаяПодсказка" id="27"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ГенерацияПодарочныхСертификатов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Save>
+				<Field>Объект.Вид</Field>
+				<Field>Объект.Количество</Field>
+			</Save>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сгенерировать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сгенерировать</Action>
+		</Command>
+		<Command name="ЭкспортВоВнешнююИС" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Экспорт во внешнюю ИС</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Экспорт во внешнюю ИС</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЭкспортВоВнешнююИС</Action>
+		</Command>
+	</Commands>
+</Form>
